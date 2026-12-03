@@ -1,0 +1,5 @@
+module ilkDers
+typeinfo appilkDers.qmltypes
+prefer :/qt/qml/ilkDers/
+depends QtQuick
+

@@ -1,0 +1,13 @@
+-rootPath
+C:/Users/ciftc/OneDrive/Documenten/ScreenShoth
+-cmake-output
+-output-file
+C:/Users/ciftc/OneDrive/Documenten/ScreenShoth/build/Desktop_Qt_6_11_2_MinGW_64_bit_Debug/.qt/qml_imports/appScreenShoth_build.cmake
+-importPath
+C:/Users/ciftc/OneDrive/Documenten/ScreenShoth/build/Desktop_Qt_6_11_2_MinGW_64_bit_Debug
+-importPath
+C:/Users/ciftc/OneDrive/Documenten/ScreenShoth/build/Desktop_Qt_6_11_2_MinGW_64_bit_Debug/ScreenShoth
+-importPath
+C:/Qt/6.11.2/mingw_64/qml
+-qrcFiles
+C:/Users/ciftc/OneDrive/Documenten/ScreenShoth/build/Desktop_Qt_6_11_2_MinGW_64_bit_Debug/.qt/rcc/qmake_ScreenShoth.qrc

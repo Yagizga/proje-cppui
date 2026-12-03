@@ -1,0 +1,12 @@
+-I
+C:/Users/ciftc/OneDrive/Documenten/ScreenShoth/build/Desktop_Qt_6_11_2_MinGW_64_bit_Debug
+-I
+C:/Users/ciftc/OneDrive/Documenten/ScreenShoth/build/Desktop_Qt_6_11_2_MinGW_64_bit_Debug/ScreenShoth
+-I
+C:/Users/ciftc/OneDrive/Documenten/ScreenShoth/build/Desktop_Qt_6_11_2_MinGW_64_bit_Debug
+-I
+C:/Qt/6.11.2/mingw_64/qml
+--resource
+C:/Users/ciftc/OneDrive/Documenten/ScreenShoth/build/Desktop_Qt_6_11_2_MinGW_64_bit_Debug/.qt/rcc/qmake_ScreenShoth.qrc
+--module
+ScreenShoth
