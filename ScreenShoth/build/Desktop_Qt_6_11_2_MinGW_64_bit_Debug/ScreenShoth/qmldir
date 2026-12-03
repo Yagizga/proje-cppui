@@ -1,5 +1,0 @@
-module ScreenShoth
-typeinfo appScreenShoth.qmltypes
-prefer :/qt/qml/ScreenShoth/
-depends QtQuick
-
